@@ -1,0 +1,7 @@
+{
+  "name": "Product Background Polisher AI",
+  "description": "Professional tool for removing backgrounds and human elements from product photos, delivering clean white or blue studio backdrops.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
